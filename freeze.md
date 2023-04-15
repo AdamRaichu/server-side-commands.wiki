@@ -18,7 +18,7 @@ freeze @p 600
 
 ### Effect
 
-This command gives the following effects to the player specified for the duration specified.
+This command gives the following effects to the player specified for the duration (in seconds) specified.
 
 | Effect | Level |
 | --- | --- |
