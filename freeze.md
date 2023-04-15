@@ -10,7 +10,7 @@
 freeze <player: (String or Target Selector)> <duration: Integer>
 
 # Freeze AdamRaichu for 30 seconds:
-freeze AdamRaichu 10
+freeze AdamRaichu 30
 
 # Freeze the nearest player for 10 minutes.
 freeze @p 600
