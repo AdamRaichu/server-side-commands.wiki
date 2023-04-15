@@ -1,1 +1,1 @@
-[Download on Modrinth](https://modrinth.com/mod/server-side-commands)
+[Download the mod on Modrinth](https://modrinth.com/mod/server-side-commands)
