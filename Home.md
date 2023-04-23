@@ -7,4 +7,4 @@ Welcome to the server-side-commands wiki!
 >
 > This wiki is a work in progress.
 
-This wiki documents specifics regarding commands and configuration (WIP; see [#1](https://github.com/AdamRaichu/server-side-commands/issues/1)).
+This wiki documents specifics regarding commands and configuration. See the sidebar to find the page you are looking for.
