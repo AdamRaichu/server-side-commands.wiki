@@ -1,0 +1,1 @@
+This file details configuration of the mod.
