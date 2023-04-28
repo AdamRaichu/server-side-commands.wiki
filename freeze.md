@@ -2,7 +2,7 @@
 
 | | |
 | --- | --- |
-| Required [Permission Level](https://minecraft.fandom.com/wiki/Permission_level) | 2 |
+| Required [Permission Level](https://minecraft.fandom.com/wiki/Permission_level) (Configurable) | 2 |
 
 ### Syntax/Examples
 
