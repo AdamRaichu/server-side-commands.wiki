@@ -1,1 +1,1 @@
-[Download the mod on Modrinth](https://modrinth.com/mod/server-side-commands)
+[Download the mod on Modrinth](https://modrinth.com/mod/server-side-commands) <img width="16px" height="16px" src="https://docs.modrinth.com/img/logo.svg">
