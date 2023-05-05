@@ -8,6 +8,11 @@ Values not attached to a specific command.
 
 A value used internally to update configuration from previous versions. Do not edit.
 
+| Value | Mod Version |
+| :---: | :---: |
+| `1` | `1.1.0` |
+| `1.1` | `1.2.0` |
+
 # /freeze
 
 ## `cmds.freeze.permissionLevel`
