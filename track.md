@@ -1,12 +1,5 @@
 ## /track
 
-> <picture>
->   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/light-theme/warning.svg">
->   <img alt="Warning" src="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/dark-theme/warning.svg">
-> </picture><br>
->
-> This page describes a feature that has not been released yet.
-
 | | |
 | --- | --- |
 | Required [Permission Level](https://minecraft.fandom.com/wiki/Permission_level) (Configurable) | 2 |
